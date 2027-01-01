@@ -1,5 +1,13 @@
 # TypeRoot
 
+> **Archived — merged into [RootBox](https://github.com/Sylvie727/rootbox)**
+>
+> TypeRoot is now built directly into **RootBox v2.0.0+** under the **Customization** tab, alongside a systemless boot animation changer, display controls, root file explorer, and the rest of the toolbox.
+>
+> Grab the latest release here: **[Sylvie727/rootbox Releases](https://github.com/Sylvie727/rootbox/releases)**
+>
+> This standalone repository is archived for reference and no longer maintained.
+
 A clean, offline-first **systemless font changer for rooted Android devices** (Android 8.0–16) supporting **Magisk**, **KernelSU / KernelSU Next**, and **APatch**.
 
 Import any `.ttf` or `.otf` font file, preview it live across specimens and phone UI mockups, and apply it systemlessly without touching `/system` directly.
